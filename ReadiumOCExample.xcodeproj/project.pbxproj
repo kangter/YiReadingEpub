@@ -1,0 +1,456 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		12797BE5AB077592E78E2CF2 /* ai_office_agents.html in Resources */ = {isa = PBXBuildFile; fileRef = 6B614DCDF6103854EEA22792 /* ai_office_agents.html */; };
+		50911D4044EA184478CC0849 /* AppSearchViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 37F456ACDCEFF2BB1B33197C /* AppSearchViewController.m */; };
+		613711C942C1D7DE8E6F5600 /* fixed_layout.epub in Resources */ = {isa = PBXBuildFile; fileRef = A0AA7CC3DD266044F3CDD067 /* fixed_layout.epub */; };
+		643134E76A3C3614A1E5537B /* AppLibrary.m in Sources */ = {isa = PBXBuildFile; fileRef = BDB3D871284680E9AFCFEDB5 /* AppLibrary.m */; };
+		6C1A8849B24EA8F8213F1D04 /* AppSettingsViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6BA4665F68F7125601C18512 /* AppSettingsViewController.m */; };
+		7D67445E4C2E04F2C95A297E /* chinese_novel.txt in Resources */ = {isa = PBXBuildFile; fileRef = 35FEB55F30B0750E24E49BF9 /* chinese_novel.txt */; };
+		8485DA7D95620B9547E35688 /* classical_chinese.epub in Resources */ = {isa = PBXBuildFile; fileRef = 2A669B1D74D888F6CAB83185 /* classical_chinese.epub */; };
+		850ED1BB26E64DDBF748BD62 /* AppCurlPOCViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DE8DD5C1C27161C5F9FAF8A9 /* AppCurlPOCViewController.m */; };
+		9ED41A45A5D3EC16666BD7B8 /* AppOutlineViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 87A881CCC3DAD09DD541DE62 /* AppOutlineViewController.m */; };
+		BEB252860ABB42E54D8A1F99 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 08D99410C9FD5104115079C8 /* AppDelegate.m */; };
+		CD54056FEC81013A2984CC4F /* YiWebTextHandle.m in Sources */ = {isa = PBXBuildFile; fileRef = A71EFB46C0D0E355CEA01F9F /* YiWebTextHandle.m */; };
+		CF2B40C3EBD09AC373C72CE1 /* AppReaderViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = DB6379E6319B79B5068297B5 /* AppReaderViewController.m */; };
+		CF88E7417534AE4F1FDDAB6A /* comic.cbz in Resources */ = {isa = PBXBuildFile; fileRef = 7478EBAD6FC57B98A3A24D32 /* comic.cbz */; };
+		D2EA672D70C056EB1F861F50 /* yicai_office_agents.html in Resources */ = {isa = PBXBuildFile; fileRef = DAE00B10848C2F51BFE05AF7 /* yicai_office_agents.html */; };
+		D87F87D289E9E1CB9B591A02 /* AppBookshelfViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 3CC193D9DDB2AE7D2F3D14C0 /* AppBookshelfViewController.m */; };
+		E14F3BFB78A03AC96358F542 /* word_sample.docx in Resources */ = {isa = PBXBuildFile; fileRef = A84CEF14B67B51DB34A15988 /* word_sample.docx */; };
+		EB8F380192E34789E64538F2 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 29059245849BDEB9546EFD60 /* main.m */; };
+		F77DDBEC5512BDEFACF1518A /* libPods-ReadiumOCExample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = CDAD23801C27A23048BB9D1D /* libPods-ReadiumOCExample.a */; };
+		FA54B001BE3FEF3FBAB0C64B /* sample.pdf in Resources */ = {isa = PBXBuildFile; fileRef = 775232286900587D04020730 /* sample.pdf */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		08D99410C9FD5104115079C8 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		11898FF04D2E012466A786CF /* Pods-ReadiumOCExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReadiumOCExample.debug.xcconfig"; path = "Target Support Files/Pods-ReadiumOCExample/Pods-ReadiumOCExample.debug.xcconfig"; sourceTree = "<group>"; };
+		26858F66DF8624867574B286 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		29059245849BDEB9546EFD60 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		2A669B1D74D888F6CAB83185 /* classical_chinese.epub */ = {isa = PBXFileReference; lastKnownFileType = file; path = classical_chinese.epub; sourceTree = "<group>"; };
+		2DCB43DC9D7C7386C4CA5CBE /* AppSearchViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppSearchViewController.h; sourceTree = "<group>"; };
+		3383770A305777A5AACD98D5 /* Pods-ReadiumOCExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReadiumOCExample.release.xcconfig"; path = "Target Support Files/Pods-ReadiumOCExample/Pods-ReadiumOCExample.release.xcconfig"; sourceTree = "<group>"; };
+		35FEB55F30B0750E24E49BF9 /* chinese_novel.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = chinese_novel.txt; sourceTree = "<group>"; };
+		37F456ACDCEFF2BB1B33197C /* AppSearchViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppSearchViewController.m; sourceTree = "<group>"; };
+		3CC193D9DDB2AE7D2F3D14C0 /* AppBookshelfViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppBookshelfViewController.m; sourceTree = "<group>"; };
+		4B857F6C2AAB42235F8536AA /* AppBookshelfViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppBookshelfViewController.h; sourceTree = "<group>"; };
+		64A935B64B4407D66A3195A0 /* ReadiumOCExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReadiumOCExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6B614DCDF6103854EEA22792 /* ai_office_agents.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = ai_office_agents.html; sourceTree = "<group>"; };
+		6BA4665F68F7125601C18512 /* AppSettingsViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppSettingsViewController.m; sourceTree = "<group>"; };
+		6EAC1BF8C48633F00BFCD23C /* AppSettingsViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppSettingsViewController.h; sourceTree = "<group>"; };
+		7478EBAD6FC57B98A3A24D32 /* comic.cbz */ = {isa = PBXFileReference; lastKnownFileType = file; path = comic.cbz; sourceTree = "<group>"; };
+		775232286900587D04020730 /* sample.pdf */ = {isa = PBXFileReference; lastKnownFileType = image.pdf; path = sample.pdf; sourceTree = "<group>"; };
+		87A881CCC3DAD09DD541DE62 /* AppOutlineViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppOutlineViewController.m; sourceTree = "<group>"; };
+		A0AA7CC3DD266044F3CDD067 /* fixed_layout.epub */ = {isa = PBXFileReference; lastKnownFileType = file; path = fixed_layout.epub; sourceTree = "<group>"; };
+		A71EFB46C0D0E355CEA01F9F /* YiWebTextHandle.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = YiWebTextHandle.m; sourceTree = "<group>"; };
+		A84CEF14B67B51DB34A15988 /* word_sample.docx */ = {isa = PBXFileReference; lastKnownFileType = file; path = word_sample.docx; sourceTree = "<group>"; };
+		BDB3D871284680E9AFCFEDB5 /* AppLibrary.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppLibrary.m; sourceTree = "<group>"; };
+		C8A9A60CB1457043A0A9660B /* YiWebTextHandle.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = YiWebTextHandle.h; sourceTree = "<group>"; };
+		C8AD7104E5178A7F02B3BBDD /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		CB584B1758609586AB838BC9 /* AppLibrary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppLibrary.h; sourceTree = "<group>"; };
+		CDAD23801C27A23048BB9D1D /* libPods-ReadiumOCExample.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReadiumOCExample.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		CEED6D1BB501685E2EEE9BED /* AppReaderViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppReaderViewController.h; sourceTree = "<group>"; };
+		D92A67028501F4E7FC8C9CAE /* AppCurlPOCViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppCurlPOCViewController.h; sourceTree = "<group>"; };
+		DAE00B10848C2F51BFE05AF7 /* yicai_office_agents.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; path = yicai_office_agents.html; sourceTree = "<group>"; };
+		DB6379E6319B79B5068297B5 /* AppReaderViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppReaderViewController.m; sourceTree = "<group>"; };
+		DE4392C37614451CB36330CE /* AppOutlineViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppOutlineViewController.h; sourceTree = "<group>"; };
+		DE8DD5C1C27161C5F9FAF8A9 /* AppCurlPOCViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppCurlPOCViewController.m; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C18F88D444D8FE65E18D39E9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F77DDBEC5512BDEFACF1518A /* libPods-ReadiumOCExample.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0D410DD59451079DA217D442 /* Samples */ = {
+			isa = PBXGroup;
+			children = (
+				6B614DCDF6103854EEA22792 /* ai_office_agents.html */,
+				35FEB55F30B0750E24E49BF9 /* chinese_novel.txt */,
+				2A669B1D74D888F6CAB83185 /* classical_chinese.epub */,
+				7478EBAD6FC57B98A3A24D32 /* comic.cbz */,
+				A0AA7CC3DD266044F3CDD067 /* fixed_layout.epub */,
+				775232286900587D04020730 /* sample.pdf */,
+				A84CEF14B67B51DB34A15988 /* word_sample.docx */,
+				DAE00B10848C2F51BFE05AF7 /* yicai_office_agents.html */,
+			);
+			path = Samples;
+			sourceTree = "<group>";
+		};
+		1D5F545FBA1B7116946BB4C6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				64A935B64B4407D66A3195A0 /* ReadiumOCExample.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		258A5BC7AC11AE7435452A2E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CDAD23801C27A23048BB9D1D /* libPods-ReadiumOCExample.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4EAE695AD1F489F78EA3E1C6 = {
+			isa = PBXGroup;
+			children = (
+				D36540CDAA07DF7F5828251E /* ReadiumOCExample */,
+				258A5BC7AC11AE7435452A2E /* Frameworks */,
+				1D5F545FBA1B7116946BB4C6 /* Products */,
+				B54064B708FAC5A574464F09 /* Pods */,
+			);
+			sourceTree = "<group>";
+		};
+		B54064B708FAC5A574464F09 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				11898FF04D2E012466A786CF /* Pods-ReadiumOCExample.debug.xcconfig */,
+				3383770A305777A5AACD98D5 /* Pods-ReadiumOCExample.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		D36540CDAA07DF7F5828251E /* ReadiumOCExample */ = {
+			isa = PBXGroup;
+			children = (
+				4B857F6C2AAB42235F8536AA /* AppBookshelfViewController.h */,
+				3CC193D9DDB2AE7D2F3D14C0 /* AppBookshelfViewController.m */,
+				D92A67028501F4E7FC8C9CAE /* AppCurlPOCViewController.h */,
+				DE8DD5C1C27161C5F9FAF8A9 /* AppCurlPOCViewController.m */,
+				C8AD7104E5178A7F02B3BBDD /* AppDelegate.h */,
+				08D99410C9FD5104115079C8 /* AppDelegate.m */,
+				CB584B1758609586AB838BC9 /* AppLibrary.h */,
+				BDB3D871284680E9AFCFEDB5 /* AppLibrary.m */,
+				DE4392C37614451CB36330CE /* AppOutlineViewController.h */,
+				87A881CCC3DAD09DD541DE62 /* AppOutlineViewController.m */,
+				CEED6D1BB501685E2EEE9BED /* AppReaderViewController.h */,
+				DB6379E6319B79B5068297B5 /* AppReaderViewController.m */,
+				2DCB43DC9D7C7386C4CA5CBE /* AppSearchViewController.h */,
+				37F456ACDCEFF2BB1B33197C /* AppSearchViewController.m */,
+				6EAC1BF8C48633F00BFCD23C /* AppSettingsViewController.h */,
+				6BA4665F68F7125601C18512 /* AppSettingsViewController.m */,
+				26858F66DF8624867574B286 /* Info.plist */,
+				29059245849BDEB9546EFD60 /* main.m */,
+				C8A9A60CB1457043A0A9660B /* YiWebTextHandle.h */,
+				A71EFB46C0D0E355CEA01F9F /* YiWebTextHandle.m */,
+				0D410DD59451079DA217D442 /* Samples */,
+			);
+			path = ReadiumOCExample;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		4AAEB485376497A479CC51C8 /* ReadiumOCExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FF064009BFBAE8E986428C4F /* Build configuration list for PBXNativeTarget "ReadiumOCExample" */;
+			buildPhases = (
+				B9D3C9CD672BC7F74D6E9E7B /* [CP] Check Pods Manifest.lock */,
+				C4D5163706E5908DC9E032F3 /* Sources */,
+				C18F88D444D8FE65E18D39E9 /* Frameworks */,
+				4FDAD6DB49035FA75C21467D /* Resources */,
+				DC4DE04E453FD7EB4C756E36 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ReadiumOCExample;
+			productName = ReadiumOCExample;
+			productReference = 64A935B64B4407D66A3195A0 /* ReadiumOCExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					4AAEB485376497A479CC51C8 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A1806D8FE767B99D399E13F3 /* Build configuration list for PBXProject "ReadiumOCExample" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "zh-Hans";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				"zh-Hans",
+			);
+			mainGroup = 4EAE695AD1F489F78EA3E1C6;
+			productRefGroup = 1D5F545FBA1B7116946BB4C6 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4AAEB485376497A479CC51C8 /* ReadiumOCExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4FDAD6DB49035FA75C21467D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12797BE5AB077592E78E2CF2 /* ai_office_agents.html in Resources */,
+				7D67445E4C2E04F2C95A297E /* chinese_novel.txt in Resources */,
+				8485DA7D95620B9547E35688 /* classical_chinese.epub in Resources */,
+				CF88E7417534AE4F1FDDAB6A /* comic.cbz in Resources */,
+				613711C942C1D7DE8E6F5600 /* fixed_layout.epub in Resources */,
+				FA54B001BE3FEF3FBAB0C64B /* sample.pdf in Resources */,
+				E14F3BFB78A03AC96358F542 /* word_sample.docx in Resources */,
+				D2EA672D70C056EB1F861F50 /* yicai_office_agents.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B9D3C9CD672BC7F74D6E9E7B /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ReadiumOCExample-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DC4DE04E453FD7EB4C756E36 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReadiumOCExample/Pods-ReadiumOCExample-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReadiumOCExample/Pods-ReadiumOCExample-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReadiumOCExample/Pods-ReadiumOCExample-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C4D5163706E5908DC9E032F3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D87F87D289E9E1CB9B591A02 /* AppBookshelfViewController.m in Sources */,
+				850ED1BB26E64DDBF748BD62 /* AppCurlPOCViewController.m in Sources */,
+				BEB252860ABB42E54D8A1F99 /* AppDelegate.m in Sources */,
+				643134E76A3C3614A1E5537B /* AppLibrary.m in Sources */,
+				9ED41A45A5D3EC16666BD7B8 /* AppOutlineViewController.m in Sources */,
+				CF2B40C3EBD09AC373C72CE1 /* AppReaderViewController.m in Sources */,
+				50911D4044EA184478CC0849 /* AppSearchViewController.m in Sources */,
+				6C1A8849B24EA8F8213F1D04 /* AppSettingsViewController.m in Sources */,
+				EB8F380192E34789E64538F2 /* main.m in Sources */,
+				CD54056FEC81013A2984CC4F /* YiWebTextHandle.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		41EC14BFA61A85B336E4F999 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 11898FF04D2E012466A786CF /* Pods-ReadiumOCExample.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58U9GH64ER;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReadiumOCExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.readium.oc.example;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		6AFE22E70BE079CBB63426F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8668ED08E8535986A57FA16B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3383770A305777A5AACD98D5 /* Pods-ReadiumOCExample.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 58U9GH64ER;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = ReadiumOCExample/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = org.readium.oc.example;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D48F58F8CA231B2301441318 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A1806D8FE767B99D399E13F3 /* Build configuration list for PBXProject "ReadiumOCExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D48F58F8CA231B2301441318 /* Debug */,
+				6AFE22E70BE079CBB63426F8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FF064009BFBAE8E986428C4F /* Build configuration list for PBXNativeTarget "ReadiumOCExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				41EC14BFA61A85B336E4F999 /* Debug */,
+				8668ED08E8535986A57FA16B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}

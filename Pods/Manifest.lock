@@ -1,0 +1,24 @@
+PODS:
+  - EpubSources (0.1.0):
+    - EpubSources/Navigator (= 0.1.0)
+    - EpubSources/Shared (= 0.1.0)
+    - EpubSources/Streamer (= 0.1.0)
+  - EpubSources/Navigator (0.1.0):
+    - EpubSources/Shared
+  - EpubSources/Shared (0.1.0)
+  - EpubSources/Streamer (0.1.0):
+    - EpubSources/Shared
+
+DEPENDENCIES:
+  - EpubSources (from `.`)
+
+EXTERNAL SOURCES:
+  EpubSources:
+    :path: "."
+
+SPEC CHECKSUMS:
+  EpubSources: 534da44114917ae24405aab44fb8a11df8e1b88f
+
+PODFILE CHECKSUM: b395305762f76ee1b90919f15b5161e8fd3b8c8c
+
+COCOAPODS: 1.16.2

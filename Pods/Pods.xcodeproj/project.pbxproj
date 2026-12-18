@@ -1,0 +1,950 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00ED85C9E5C353F96CE33F4DF082DB7E /* RDEPUBParser.m in Sources */ = {isa = PBXBuildFile; fileRef = B9736BF57FA7B2CE2D18270C7D83F057 /* RDEPUBParser.m */; };
+		05A50D801D467B198ACF663D7DC93049 /* RDZIPArchive.m in Sources */ = {isa = PBXBuildFile; fileRef = 7E5788DCC05C8815369412871AE71E92 /* RDZIPArchive.m */; };
+		0865FA1DDEED61374E6F7D7D10B53492 /* RDEPUBDeobfuscator.m in Sources */ = {isa = PBXBuildFile; fileRef = 4ED6909B3470D1EBD7691C41F39D8FE7 /* RDEPUBDeobfuscator.m */; };
+		10352AF85903660A0C3A80049C023926 /* RDXMLDocument.m in Sources */ = {isa = PBXBuildFile; fileRef = 1334DFF340BC46440C4F8B569FA569F3 /* RDXMLDocument.m */; };
+		1A229E3873968CB6805FB02FBEBE46BC /* RDLocator.h in Headers */ = {isa = PBXBuildFile; fileRef = E4022C2E6C114EA8782D21E836B696B4 /* RDLocator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1C38ABF221C4F993D6D6ECF364CB32C5 /* RDJSON.h in Headers */ = {isa = PBXBuildFile; fileRef = BF6E7F6FD0CDBBCE8BCF206FF27813AE /* RDJSON.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		1FC4AE83CF4B0DE15CD30C68F05FAA28 /* RDNavigator.h in Headers */ = {isa = PBXBuildFile; fileRef = F4142849473AFD29D4611A34595C4B17 /* RDNavigator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2266BEC0ED0F74A7475626EE0421981D /* RDResource.h in Headers */ = {isa = PBXBuildFile; fileRef = A83231897A698052B94B16BA5FBF2306 /* RDResource.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2C4B20AC1BEFF5F7B45710A56B2970C9 /* ReadiumOCNavigator.h in Headers */ = {isa = PBXBuildFile; fileRef = BC2E0C6471A8E40ADAA0C92A48859515 /* ReadiumOCNavigator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2CC7876464410521585B31CF0BADCB66 /* RDEPUBNavigatorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A05F2BC2E69BDAA420BCD0439CF493FF /* RDEPUBNavigatorViewController.m */; };
+		2ED44E3967DD7109269CE32C666F5949 /* RDManifest.h in Headers */ = {isa = PBXBuildFile; fileRef = 1E452DB4DE6BFEEFB9FA3F9641B3135B /* RDManifest.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		30DEA2758D6B49727A92848D47601EE3 /* RDPublication.h in Headers */ = {isa = PBXBuildFile; fileRef = 06F08968EC02B938BB6880C615060096 /* RDPublication.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		32F9EE859644E996C328B692217AB957 /* ReadiumOCShared.h in Headers */ = {isa = PBXBuildFile; fileRef = 3F888B508B4BACDAC08B9524A22B111C /* ReadiumOCShared.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		37BD3DA7A0FE250CE1A94A54E0374896 /* RDFetcher.m in Sources */ = {isa = PBXBuildFile; fileRef = A98A4168522587EE6BBE6C37A27FE1B5 /* RDFetcher.m */; };
+		49359F6962B509C6CDCC209007E8754C /* RDLocalizedString.h in Headers */ = {isa = PBXBuildFile; fileRef = 1CD70DE722DB2DC6ECD52A289B9E35DB /* RDLocalizedString.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4F96BD1A8335D0083EEEDDA7AD40CB6B /* RDEPUBNavigationParser.h in Headers */ = {isa = PBXBuildFile; fileRef = D2704FBC3CFC0E0787D59E61AAC62619 /* RDEPUBNavigationParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		50F4684808720EFA262AD9BBF9082E3E /* RDPublicationServices.m in Sources */ = {isa = PBXBuildFile; fileRef = 36F8755EA98EEFEE932864984B99C5E5 /* RDPublicationServices.m */; };
+		58C2DE5C71BAB496FC604C2FBC163026 /* RDError.m in Sources */ = {isa = PBXBuildFile; fileRef = D375A9DEB1A402DD5943612DDB2EA4D7 /* RDError.m */; };
+		59586ACC30238AC4C3D2F81452C29B72 /* RDImageParser.m in Sources */ = {isa = PBXBuildFile; fileRef = C8973333BC99A198E3A67EDC5DDCBE4A /* RDImageParser.m */; };
+		59D50879E96118C5801125DD7D98AF07 /* RDHTMLArticleParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 8F4BC38A0677A01E09EA16FBF27A0588 /* RDHTMLArticleParser.m */; };
+		5BE047F75161194DBB56F50CD87BE522 /* readium-navigator.js in Resources */ = {isa = PBXBuildFile; fileRef = EEEC53142C6B6ABF40963EACA689D48E /* readium-navigator.js */; };
+		5C98A176F616181753D0751CE1138AEB /* RDImageParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 9289980948A7B6047884B8B8755E16FA /* RDImageParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		60C40E03A8159530581C4673A409B8F0 /* RDLocator.m in Sources */ = {isa = PBXBuildFile; fileRef = 17332070EF605915ED6C8817E3651746 /* RDLocator.m */; };
+		64BEC1005E34995FAED773B44CD425BB /* RDXMLDocument.h in Headers */ = {isa = PBXBuildFile; fileRef = 821266DF8C4437FE8F47214C75C181EE /* RDXMLDocument.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		6581101C6BC85C9A0D9A718ABB96B074 /* RDEPUBPositionsService.h in Headers */ = {isa = PBXBuildFile; fileRef = FE872E6A2A45E5E14CC440304E62160B /* RDEPUBPositionsService.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		66B5B0C7CEF011789017FFF6753C9E17 /* RDContributor.h in Headers */ = {isa = PBXBuildFile; fileRef = 3420AEADCBDD18FEC609145EBB9028ED /* RDContributor.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		69802762321F01984E32A6070E9689CF /* EpubSources-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 6134E6DA6AAEB09119157F603005A897 /* EpubSources-dummy.m */; };
+		69C2E386EC0621B496C1AB974355EFF4 /* RDEPUBParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 74D263DFA60DAA8F609912CA5A212D97 /* RDEPUBParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		69E58489069894AD40CE906DC1BF54A4 /* RDLink.m in Sources */ = {isa = PBXBuildFile; fileRef = AD0FA6700EDCC87E1E6A46043952D24C /* RDLink.m */; };
+		6B756A8205F40C9A9C49CE679F5D05E4 /* RDImageNavigatorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 77E82B263AEFC6821C2ED00203E388F2 /* RDImageNavigatorViewController.m */; };
+		6D60C3448E516ECFDBCA1918A0E73B2C /* RDLocalizedString.m in Sources */ = {isa = PBXBuildFile; fileRef = 2C8604B3DB1296C34FEA9825B2630CED /* RDLocalizedString.m */; };
+		71668B7D88D0A05186296AC2A29971DD /* RDZIPArchive.h in Headers */ = {isa = PBXBuildFile; fileRef = A43919737764A6AB658FB5C6C5D42AAC /* RDZIPArchive.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		78CBD361C3EBF03BBA8042EEE05BDBF7 /* RDPublicationOpener.m in Sources */ = {isa = PBXBuildFile; fileRef = 834079BA611A27AAE65F8F3F29017E92 /* RDPublicationOpener.m */; };
+		7A32FCFA569C9783F819FBDD958C7DB9 /* RDJSON.m in Sources */ = {isa = PBXBuildFile; fileRef = 68DA5860AD84A78A7445159C01FB11DD /* RDJSON.m */; };
+		7A7D51F836A384B76550EA57EF285E5E /* RDContributor.m in Sources */ = {isa = PBXBuildFile; fileRef = EB87FAFAD8F408A7E2E474A10B3EF7A4 /* RDContributor.m */; };
+		7D98765D682EC1972AACEDFC3BC85944 /* RDMetadata.m in Sources */ = {isa = PBXBuildFile; fileRef = 288AE4BE53D0D4C926BB1B206F75E358 /* RDMetadata.m */; };
+		7EF5632E1DF3307025C5EEB0641DFEA1 /* Pods-ReadiumOCExample-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = E435C43229A10CBD4C9A8D428AD55226 /* Pods-ReadiumOCExample-dummy.m */; };
+		80F3042B2B4FDCB80C9F3BB95E347B8C /* RDHTMLArticleParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 43A5D4132ED8A98766D384C173883FAC /* RDHTMLArticleParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		87D08BC68BEBA984D379566B498DB468 /* RDPDFNavigatorViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 0CB07DEB9A59AF72A06D7E6A20C05E08 /* RDPDFNavigatorViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8CA71B563F2FDD2798BBC8E80F991AB5 /* RDPublicationServices.h in Headers */ = {isa = PBXBuildFile; fileRef = 0A50CD4B6AB777F216ABA1D352CACAAD /* RDPublicationServices.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8E107BADE3E0D3FA9C525002BDEE3A19 /* RDEPUBDeobfuscator.h in Headers */ = {isa = PBXBuildFile; fileRef = 0624393B39FC56BEFDB82E8C914321FF /* RDEPUBDeobfuscator.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8FFBB41ABD638046EAAB755E81EF463F /* RDDecoration.h in Headers */ = {isa = PBXBuildFile; fileRef = 33BDB0542553FF7B574D7E0040D2DF9E /* RDDecoration.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		91F75FD80E0F223D951C5E131B340317 /* RDLink.h in Headers */ = {isa = PBXBuildFile; fileRef = CC6C91BA351E7DA8E12D7FDED72455EF /* RDLink.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		979C232560541B15B63677D5BB03951F /* RDPublicationResourceHandler.m in Sources */ = {isa = PBXBuildFile; fileRef = 13934B56470AEA62AA8DF9C1E2228ED8 /* RDPublicationResourceHandler.m */; };
+		99A343C81E72E406F258885B2DA4E1C5 /* RDImageNavigatorViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 0312E261831DAB82D53F54B91A3070BA /* RDImageNavigatorViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		9A13504D58328145D8651F88CA0103EE /* RDEPUBPreferences.h in Headers */ = {isa = PBXBuildFile; fileRef = DEE618056AE1C709F9400E4E2F55298A /* RDEPUBPreferences.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A467DD8FE7C0138CFDF44ACDB2FD02F8 /* RDPublication.m in Sources */ = {isa = PBXBuildFile; fileRef = 2705337C42C9914456D79557E6AAE04A /* RDPublication.m */; };
+		A6AA648D8A40568501B0027B438D5B60 /* ReadiumOCStreamer.h in Headers */ = {isa = PBXBuildFile; fileRef = 0B4A42FE546A6E181EFF85706EE639F5 /* ReadiumOCStreamer.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A6EE6CAD5535F8E5FB5AD52125D2BD86 /* RDManifest.m in Sources */ = {isa = PBXBuildFile; fileRef = 9CA9FAC78883AD4897031C505C2DBDE2 /* RDManifest.m */; };
+		AB09A70314508439FBBFCBEBB78C52D9 /* RDPublicationResourceHandler.h in Headers */ = {isa = PBXBuildFile; fileRef = 0FA69B641E4851C276FAC35AA511B8BE /* RDPublicationResourceHandler.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		AE5ABA4C9F61E425E064DD23A16105B6 /* RDPDFParser.h in Headers */ = {isa = PBXBuildFile; fileRef = 5419D3400830E43B29A22E19E0235554 /* RDPDFParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B04996B1A509433CA29E27EF69B792EA /* RDEPUBPositionsService.m in Sources */ = {isa = PBXBuildFile; fileRef = BF0F1DEEDBA1B08F1D85DFC8217822B7 /* RDEPUBPositionsService.m */; };
+		B3594FCC42CACE6F5674FEC50E46C174 /* RDResource.m in Sources */ = {isa = PBXBuildFile; fileRef = 99DDDF85F6D80DE37A35F34068211F68 /* RDResource.m */; };
+		B44DE1DF8A8717007ABEBEA55F7F032A /* RDEPUBNavigatorViewController.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B7D20ADB6BC1C86DB1EABB6BF539249 /* RDEPUBNavigatorViewController.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		B90EE5B5C1BB4A10CCEDDBB6CC25F949 /* RDPDFNavigatorViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E7952933DBC72615E5795F74550AD3A /* RDPDFNavigatorViewController.m */; };
+		BEAEBA5F2C7E1A0A4B4A7E85C10C2FC2 /* RDPublicationParser.m in Sources */ = {isa = PBXBuildFile; fileRef = FB9B330343767EE008F8E2040AAF752E /* RDPublicationParser.m */; };
+		C396C8EEA9B56185C5CD611E8FEDA858 /* RDError.h in Headers */ = {isa = PBXBuildFile; fileRef = 839B275F8C4808C1A2D411CF1DB34802 /* RDError.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C4F296F6921857C77456606FC3193513 /* RDMediaType.h in Headers */ = {isa = PBXBuildFile; fileRef = 5582A092926FEAD0C0835D675971AD9F /* RDMediaType.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C6DE69A9E34F640C4B399CB009BA9A75 /* RDDOCXParser.h in Headers */ = {isa = PBXBuildFile; fileRef = A50A6CAA7A6286D2F21DD9782BAEC001 /* RDDOCXParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C9931B04994B720A0896F2F675DBECD3 /* RDEPUBPreferences.m in Sources */ = {isa = PBXBuildFile; fileRef = F9103DD739F6D3D7A4DB8ED0BE8C7825 /* RDEPUBPreferences.m */; };
+		CC91ACAAC60F967149850FBA7CE99955 /* RDNavigatorResources.h in Headers */ = {isa = PBXBuildFile; fileRef = 30C1EEF6729902ABAF0D4D51ED8E03CB /* RDNavigatorResources.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		CD0F3E67550C3F39C151A347186C1735 /* RDFetcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 4CE4795573E526E0F61716F965C36F0B /* RDFetcher.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D122DB46E348F80613DCCEADEAE8BADA /* RDPublicationParser.h in Headers */ = {isa = PBXBuildFile; fileRef = ED3701FC04BC0B68EFD2D11EA2B41DCA /* RDPublicationParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D1F651A738E083A247B98123EAF9CC26 /* RDDOCXParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 217209A1DE74AF951FB42C5673D54268 /* RDDOCXParser.m */; };
+		D4DF716F0D7EFB787160B212C52A8E97 /* readium-navigator.css in Resources */ = {isa = PBXBuildFile; fileRef = 6760F312B9BD10F2E3F6CDAD893D24EF /* readium-navigator.css */; };
+		D7BB31516239B2D97D7A7EC45A3FA621 /* RDHREF.h in Headers */ = {isa = PBXBuildFile; fileRef = E6BAA1E7464FC8A65E9E8690C57A15E2 /* RDHREF.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D84EF13735E2241F88FBC69625E6D48E /* RDNavigator.m in Sources */ = {isa = PBXBuildFile; fileRef = 0A47A8941C69380C1AECC88C35B84E74 /* RDNavigator.m */; };
+		DA08EEC6E3A01ECB732AD6D8FCA2815F /* RDPublicationOpener.h in Headers */ = {isa = PBXBuildFile; fileRef = 2E2EB3B0A80E57C4083FAB5FCC9AC3AC /* RDPublicationOpener.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		DFE556868ACD12FAA7FA142D18F5AA4C /* RDMediaType.m in Sources */ = {isa = PBXBuildFile; fileRef = 5B4C1BA1B3D5208B04F9FD85628B4835 /* RDMediaType.m */; };
+		E294BA22CE17B55D80B0B0ABDED69A7B /* RDTextParser.m in Sources */ = {isa = PBXBuildFile; fileRef = 60300CAF16BB6FEF3787E6CEE2036D72 /* RDTextParser.m */; };
+		F08CD4EA36DE2673CD23E41AEA9B4643 /* RDHREF.m in Sources */ = {isa = PBXBuildFile; fileRef = F625AB11E8BD2AB91F472F41BB1D13D5 /* RDHREF.m */; };
+		F11C69005658C9E6C1E59AA4F1052B78 /* RDTextParser.h in Headers */ = {isa = PBXBuildFile; fileRef = A1B1EC1BF7A87247B143C375DC149BB3 /* RDTextParser.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		F75C17560903F5EA3817F0A26DA1B6D5 /* RDPDFParser.m in Sources */ = {isa = PBXBuildFile; fileRef = F5585D0007B05ACFEF53B28CB801B511 /* RDPDFParser.m */; };
+		FB68347254354A9B2DC5EE8158040F62 /* RDEPUBNavigationParser.m in Sources */ = {isa = PBXBuildFile; fileRef = A72704074CF96EA43B26D496C4022243 /* RDEPUBNavigationParser.m */; };
+		FCC898E5CDFA7B6056EDC1318B8E0D5B /* RDDecoration.m in Sources */ = {isa = PBXBuildFile; fileRef = D90285920C3069FCA262980F9DAB8CBC /* RDDecoration.m */; };
+		FFA170FFAD96201E132B8E52194EAA15 /* RDMetadata.h in Headers */ = {isa = PBXBuildFile; fileRef = 5EF3BCC5BF8ADA798DEB5CC35EA9529E /* RDMetadata.h */; settings = {ATTRIBUTES = (Project, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0E9F12C9E3FA7DEC9212C20D4EF03779 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA29C625A0B1AAA8314B73D5098210AF;
+			remoteInfo = "EpubSources-EpubSourcesNavigator";
+		};
+		D8BAC81A04BA8ABCCB22C700394E8F9B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6922EA1647E7762815657F6198909978;
+			remoteInfo = EpubSources;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0095BD75A7603E981BB2D9F7F95F7C89 /* EpubSources */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = EpubSources; path = libEpubSources.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		0312E261831DAB82D53F54B91A3070BA /* RDImageNavigatorViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDImageNavigatorViewController.h; path = Sources/Navigator/RDImageNavigatorViewController.h; sourceTree = "<group>"; };
+		03A52B575239AA585075D49204E972CC /* ResourceBundle-EpubSourcesNavigator-EpubSources-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "ResourceBundle-EpubSourcesNavigator-EpubSources-Info.plist"; sourceTree = "<group>"; };
+		04D3F7F278036E8FA03775452E6832AC /* EpubSources.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = EpubSources.debug.xcconfig; sourceTree = "<group>"; };
+		0624393B39FC56BEFDB82E8C914321FF /* RDEPUBDeobfuscator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBDeobfuscator.h; path = Sources/Streamer/RDEPUBDeobfuscator.h; sourceTree = "<group>"; };
+		06F08968EC02B938BB6880C615060096 /* RDPublication.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPublication.h; path = Sources/Shared/RDPublication.h; sourceTree = "<group>"; };
+		0A47A8941C69380C1AECC88C35B84E74 /* RDNavigator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDNavigator.m; path = Sources/Navigator/RDNavigator.m; sourceTree = "<group>"; };
+		0A50CD4B6AB777F216ABA1D352CACAAD /* RDPublicationServices.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPublicationServices.h; path = Sources/Shared/RDPublicationServices.h; sourceTree = "<group>"; };
+		0B4A42FE546A6E181EFF85706EE639F5 /* ReadiumOCStreamer.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ReadiumOCStreamer.h; path = Sources/Streamer/ReadiumOCStreamer.h; sourceTree = "<group>"; };
+		0CB07DEB9A59AF72A06D7E6A20C05E08 /* RDPDFNavigatorViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPDFNavigatorViewController.h; path = Sources/Navigator/RDPDFNavigatorViewController.h; sourceTree = "<group>"; };
+		0FA69B641E4851C276FAC35AA511B8BE /* RDPublicationResourceHandler.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPublicationResourceHandler.h; path = Sources/Navigator/RDPublicationResourceHandler.h; sourceTree = "<group>"; };
+		1334DFF340BC46440C4F8B569FA569F3 /* RDXMLDocument.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDXMLDocument.m; path = Sources/Streamer/RDXMLDocument.m; sourceTree = "<group>"; };
+		13934B56470AEA62AA8DF9C1E2228ED8 /* RDPublicationResourceHandler.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPublicationResourceHandler.m; path = Sources/Navigator/RDPublicationResourceHandler.m; sourceTree = "<group>"; };
+		17332070EF605915ED6C8817E3651746 /* RDLocator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDLocator.m; path = Sources/Shared/RDLocator.m; sourceTree = "<group>"; };
+		1CD70DE722DB2DC6ECD52A289B9E35DB /* RDLocalizedString.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDLocalizedString.h; path = Sources/Shared/RDLocalizedString.h; sourceTree = "<group>"; };
+		1E452DB4DE6BFEEFB9FA3F9641B3135B /* RDManifest.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDManifest.h; path = Sources/Shared/RDManifest.h; sourceTree = "<group>"; };
+		217209A1DE74AF951FB42C5673D54268 /* RDDOCXParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDDOCXParser.m; path = Sources/Streamer/RDDOCXParser.m; sourceTree = "<group>"; };
+		2705337C42C9914456D79557E6AAE04A /* RDPublication.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPublication.m; path = Sources/Shared/RDPublication.m; sourceTree = "<group>"; };
+		288AE4BE53D0D4C926BB1B206F75E358 /* RDMetadata.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDMetadata.m; path = Sources/Shared/RDMetadata.m; sourceTree = "<group>"; };
+		2C8604B3DB1296C34FEA9825B2630CED /* RDLocalizedString.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDLocalizedString.m; path = Sources/Shared/RDLocalizedString.m; sourceTree = "<group>"; };
+		2E2EB3B0A80E57C4083FAB5FCC9AC3AC /* RDPublicationOpener.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPublicationOpener.h; path = Sources/Streamer/RDPublicationOpener.h; sourceTree = "<group>"; };
+		30C1EEF6729902ABAF0D4D51ED8E03CB /* RDNavigatorResources.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDNavigatorResources.h; path = Sources/Navigator/RDNavigatorResources.h; sourceTree = "<group>"; };
+		33BDB0542553FF7B574D7E0040D2DF9E /* RDDecoration.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDDecoration.h; path = Sources/Navigator/RDDecoration.h; sourceTree = "<group>"; };
+		3420AEADCBDD18FEC609145EBB9028ED /* RDContributor.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDContributor.h; path = Sources/Shared/RDContributor.h; sourceTree = "<group>"; };
+		3579C93F9A989798865AE9949655742A /* EpubSources.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = EpubSources.release.xcconfig; sourceTree = "<group>"; };
+		36F8755EA98EEFEE932864984B99C5E5 /* RDPublicationServices.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPublicationServices.m; path = Sources/Shared/RDPublicationServices.m; sourceTree = "<group>"; };
+		3F73B867EAEFFEC8A1FA7D2C8DFFEF28 /* EpubSources-EpubSourcesNavigator */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; name = "EpubSources-EpubSourcesNavigator"; path = EpubSourcesNavigator.bundle; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F888B508B4BACDAC08B9524A22B111C /* ReadiumOCShared.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ReadiumOCShared.h; path = Sources/Shared/ReadiumOCShared.h; sourceTree = "<group>"; };
+		43A5D4132ED8A98766D384C173883FAC /* RDHTMLArticleParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDHTMLArticleParser.h; path = Sources/Streamer/RDHTMLArticleParser.h; sourceTree = "<group>"; };
+		4CE4795573E526E0F61716F965C36F0B /* RDFetcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDFetcher.h; path = Sources/Shared/RDFetcher.h; sourceTree = "<group>"; };
+		4ED6909B3470D1EBD7691C41F39D8FE7 /* RDEPUBDeobfuscator.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBDeobfuscator.m; path = Sources/Streamer/RDEPUBDeobfuscator.m; sourceTree = "<group>"; };
+		5419D3400830E43B29A22E19E0235554 /* RDPDFParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPDFParser.h; path = Sources/Streamer/RDPDFParser.h; sourceTree = "<group>"; };
+		5582A092926FEAD0C0835D675971AD9F /* RDMediaType.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDMediaType.h; path = Sources/Shared/RDMediaType.h; sourceTree = "<group>"; };
+		5B4C1BA1B3D5208B04F9FD85628B4835 /* RDMediaType.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDMediaType.m; path = Sources/Shared/RDMediaType.m; sourceTree = "<group>"; };
+		5E7952933DBC72615E5795F74550AD3A /* RDPDFNavigatorViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPDFNavigatorViewController.m; path = Sources/Navigator/RDPDFNavigatorViewController.m; sourceTree = "<group>"; };
+		5EF3BCC5BF8ADA798DEB5CC35EA9529E /* RDMetadata.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDMetadata.h; path = Sources/Shared/RDMetadata.h; sourceTree = "<group>"; };
+		60300CAF16BB6FEF3787E6CEE2036D72 /* RDTextParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDTextParser.m; path = Sources/Streamer/RDTextParser.m; sourceTree = "<group>"; };
+		6055ADAAE32C3629D9B074EE37FF8B7D /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		6134E6DA6AAEB09119157F603005A897 /* EpubSources-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "EpubSources-dummy.m"; sourceTree = "<group>"; };
+		63F66C70D0AE062E5CD7A3FDB0F53AFD /* Pods-ReadiumOCExample-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-ReadiumOCExample-acknowledgements.plist"; sourceTree = "<group>"; };
+		6760F312B9BD10F2E3F6CDAD893D24EF /* readium-navigator.css */ = {isa = PBXFileReference; includeInIndex = 1; name = "readium-navigator.css"; path = "Sources/Navigator/Resources/readium-navigator.css"; sourceTree = "<group>"; };
+		68DA5860AD84A78A7445159C01FB11DD /* RDJSON.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDJSON.m; path = Sources/Shared/RDJSON.m; sourceTree = "<group>"; };
+		74D263DFA60DAA8F609912CA5A212D97 /* RDEPUBParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBParser.h; path = Sources/Streamer/RDEPUBParser.h; sourceTree = "<group>"; };
+		77E82B263AEFC6821C2ED00203E388F2 /* RDImageNavigatorViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDImageNavigatorViewController.m; path = Sources/Navigator/RDImageNavigatorViewController.m; sourceTree = "<group>"; };
+		7D0F3CFB982D4B803697D25FD91DEBDA /* Pods-ReadiumOCExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ReadiumOCExample.debug.xcconfig"; sourceTree = "<group>"; };
+		7E5788DCC05C8815369412871AE71E92 /* RDZIPArchive.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDZIPArchive.m; path = Sources/Shared/RDZIPArchive.m; sourceTree = "<group>"; };
+		821266DF8C4437FE8F47214C75C181EE /* RDXMLDocument.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDXMLDocument.h; path = Sources/Streamer/RDXMLDocument.h; sourceTree = "<group>"; };
+		834079BA611A27AAE65F8F3F29017E92 /* RDPublicationOpener.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPublicationOpener.m; path = Sources/Streamer/RDPublicationOpener.m; sourceTree = "<group>"; };
+		839B275F8C4808C1A2D411CF1DB34802 /* RDError.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDError.h; path = Sources/Shared/RDError.h; sourceTree = "<group>"; };
+		8F4BC38A0677A01E09EA16FBF27A0588 /* RDHTMLArticleParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDHTMLArticleParser.m; path = Sources/Streamer/RDHTMLArticleParser.m; sourceTree = "<group>"; };
+		9289980948A7B6047884B8B8755E16FA /* RDImageParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDImageParser.h; path = Sources/Streamer/RDImageParser.h; sourceTree = "<group>"; };
+		93921C602D22BA007BDDC91EC8B64447 /* EpubSources.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = EpubSources.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		99DDDF85F6D80DE37A35F34068211F68 /* RDResource.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDResource.m; path = Sources/Shared/RDResource.m; sourceTree = "<group>"; };
+		9B7D20ADB6BC1C86DB1EABB6BF539249 /* RDEPUBNavigatorViewController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBNavigatorViewController.h; path = Sources/Navigator/RDEPUBNavigatorViewController.h; sourceTree = "<group>"; };
+		9CA9FAC78883AD4897031C505C2DBDE2 /* RDManifest.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDManifest.m; path = Sources/Shared/RDManifest.m; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A05F2BC2E69BDAA420BCD0439CF493FF /* RDEPUBNavigatorViewController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBNavigatorViewController.m; path = Sources/Navigator/RDEPUBNavigatorViewController.m; sourceTree = "<group>"; };
+		A1B1EC1BF7A87247B143C375DC149BB3 /* RDTextParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDTextParser.h; path = Sources/Streamer/RDTextParser.h; sourceTree = "<group>"; };
+		A40C5B973182732AD0DE6C3351CF4FFE /* EpubSources-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "EpubSources-prefix.pch"; sourceTree = "<group>"; };
+		A43919737764A6AB658FB5C6C5D42AAC /* RDZIPArchive.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDZIPArchive.h; path = Sources/Shared/RDZIPArchive.h; sourceTree = "<group>"; };
+		A50A6CAA7A6286D2F21DD9782BAEC001 /* RDDOCXParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDDOCXParser.h; path = Sources/Streamer/RDDOCXParser.h; sourceTree = "<group>"; };
+		A72704074CF96EA43B26D496C4022243 /* RDEPUBNavigationParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBNavigationParser.m; path = Sources/Streamer/RDEPUBNavigationParser.m; sourceTree = "<group>"; };
+		A83231897A698052B94B16BA5FBF2306 /* RDResource.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDResource.h; path = Sources/Shared/RDResource.h; sourceTree = "<group>"; };
+		A98A4168522587EE6BBE6C37A27FE1B5 /* RDFetcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDFetcher.m; path = Sources/Shared/RDFetcher.m; sourceTree = "<group>"; };
+		ACEDD0F60DE88770695F62DCF304A239 /* Pods-ReadiumOCExample-resources.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-ReadiumOCExample-resources.sh"; sourceTree = "<group>"; };
+		AD0FA6700EDCC87E1E6A46043952D24C /* RDLink.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDLink.m; path = Sources/Shared/RDLink.m; sourceTree = "<group>"; };
+		B9736BF57FA7B2CE2D18270C7D83F057 /* RDEPUBParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBParser.m; path = Sources/Streamer/RDEPUBParser.m; sourceTree = "<group>"; };
+		BC2E0C6471A8E40ADAA0C92A48859515 /* ReadiumOCNavigator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = ReadiumOCNavigator.h; path = Sources/Navigator/ReadiumOCNavigator.h; sourceTree = "<group>"; };
+		BF0F1DEEDBA1B08F1D85DFC8217822B7 /* RDEPUBPositionsService.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBPositionsService.m; path = Sources/Streamer/RDEPUBPositionsService.m; sourceTree = "<group>"; };
+		BF6E7F6FD0CDBBCE8BCF206FF27813AE /* RDJSON.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDJSON.h; path = Sources/Shared/RDJSON.h; sourceTree = "<group>"; };
+		C8973333BC99A198E3A67EDC5DDCBE4A /* RDImageParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDImageParser.m; path = Sources/Streamer/RDImageParser.m; sourceTree = "<group>"; };
+		CC6C91BA351E7DA8E12D7FDED72455EF /* RDLink.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDLink.h; path = Sources/Shared/RDLink.h; sourceTree = "<group>"; };
+		D2704FBC3CFC0E0787D59E61AAC62619 /* RDEPUBNavigationParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBNavigationParser.h; path = Sources/Streamer/RDEPUBNavigationParser.h; sourceTree = "<group>"; };
+		D375A9DEB1A402DD5943612DDB2EA4D7 /* RDError.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDError.m; path = Sources/Shared/RDError.m; sourceTree = "<group>"; };
+		D7D684C71E10A03A67082C5F963D4EA4 /* Pods-ReadiumOCExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-ReadiumOCExample.release.xcconfig"; sourceTree = "<group>"; };
+		D90285920C3069FCA262980F9DAB8CBC /* RDDecoration.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDDecoration.m; path = Sources/Navigator/RDDecoration.m; sourceTree = "<group>"; };
+		D92FA14D6884D34ADA3E99CDD390004F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		DE585BBF3B2FD45CFDC5C94ECA139561 /* Pods-ReadiumOCExample */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-ReadiumOCExample"; path = "libPods-ReadiumOCExample.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		DEE618056AE1C709F9400E4E2F55298A /* RDEPUBPreferences.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBPreferences.h; path = Sources/Navigator/RDEPUBPreferences.h; sourceTree = "<group>"; };
+		E4022C2E6C114EA8782D21E836B696B4 /* RDLocator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDLocator.h; path = Sources/Shared/RDLocator.h; sourceTree = "<group>"; };
+		E435C43229A10CBD4C9A8D428AD55226 /* Pods-ReadiumOCExample-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-ReadiumOCExample-dummy.m"; sourceTree = "<group>"; };
+		E57E1C27C2A0F76D7CB564AAE34BB5EC /* Pods-ReadiumOCExample-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-ReadiumOCExample-acknowledgements.markdown"; sourceTree = "<group>"; };
+		E6BAA1E7464FC8A65E9E8690C57A15E2 /* RDHREF.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDHREF.h; path = Sources/Shared/RDHREF.h; sourceTree = "<group>"; };
+		EB87FAFAD8F408A7E2E474A10B3EF7A4 /* RDContributor.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDContributor.m; path = Sources/Shared/RDContributor.m; sourceTree = "<group>"; };
+		ED3701FC04BC0B68EFD2D11EA2B41DCA /* RDPublicationParser.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDPublicationParser.h; path = Sources/Streamer/RDPublicationParser.h; sourceTree = "<group>"; };
+		EEEC53142C6B6ABF40963EACA689D48E /* readium-navigator.js */ = {isa = PBXFileReference; includeInIndex = 1; name = "readium-navigator.js"; path = "Sources/Navigator/Resources/readium-navigator.js"; sourceTree = "<group>"; };
+		F4142849473AFD29D4611A34595C4B17 /* RDNavigator.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDNavigator.h; path = Sources/Navigator/RDNavigator.h; sourceTree = "<group>"; };
+		F5585D0007B05ACFEF53B28CB801B511 /* RDPDFParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPDFParser.m; path = Sources/Streamer/RDPDFParser.m; sourceTree = "<group>"; };
+		F625AB11E8BD2AB91F472F41BB1D13D5 /* RDHREF.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDHREF.m; path = Sources/Shared/RDHREF.m; sourceTree = "<group>"; };
+		F9103DD739F6D3D7A4DB8ED0BE8C7825 /* RDEPUBPreferences.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDEPUBPreferences.m; path = Sources/Navigator/RDEPUBPreferences.m; sourceTree = "<group>"; };
+		FB9B330343767EE008F8E2040AAF752E /* RDPublicationParser.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = RDPublicationParser.m; path = Sources/Streamer/RDPublicationParser.m; sourceTree = "<group>"; };
+		FE872E6A2A45E5E14CC440304E62160B /* RDEPUBPositionsService.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = RDEPUBPositionsService.h; path = Sources/Streamer/RDEPUBPositionsService.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		2309F6627E8938250882B2EAC04119B8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98FC40458CBCD2803911B0CFD6793419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B3BF57DDF4FF1EC5338CDBF8D0EBB120 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00614EFEA80DD9A2C4397FB34076F174 /* Navigator */ = {
+			isa = PBXGroup;
+			children = (
+				33BDB0542553FF7B574D7E0040D2DF9E /* RDDecoration.h */,
+				D90285920C3069FCA262980F9DAB8CBC /* RDDecoration.m */,
+				9B7D20ADB6BC1C86DB1EABB6BF539249 /* RDEPUBNavigatorViewController.h */,
+				A05F2BC2E69BDAA420BCD0439CF493FF /* RDEPUBNavigatorViewController.m */,
+				DEE618056AE1C709F9400E4E2F55298A /* RDEPUBPreferences.h */,
+				F9103DD739F6D3D7A4DB8ED0BE8C7825 /* RDEPUBPreferences.m */,
+				0312E261831DAB82D53F54B91A3070BA /* RDImageNavigatorViewController.h */,
+				77E82B263AEFC6821C2ED00203E388F2 /* RDImageNavigatorViewController.m */,
+				F4142849473AFD29D4611A34595C4B17 /* RDNavigator.h */,
+				0A47A8941C69380C1AECC88C35B84E74 /* RDNavigator.m */,
+				30C1EEF6729902ABAF0D4D51ED8E03CB /* RDNavigatorResources.h */,
+				0CB07DEB9A59AF72A06D7E6A20C05E08 /* RDPDFNavigatorViewController.h */,
+				5E7952933DBC72615E5795F74550AD3A /* RDPDFNavigatorViewController.m */,
+				0FA69B641E4851C276FAC35AA511B8BE /* RDPublicationResourceHandler.h */,
+				13934B56470AEA62AA8DF9C1E2228ED8 /* RDPublicationResourceHandler.m */,
+				6760F312B9BD10F2E3F6CDAD893D24EF /* readium-navigator.css */,
+				EEEC53142C6B6ABF40963EACA689D48E /* readium-navigator.js */,
+				BC2E0C6471A8E40ADAA0C92A48859515 /* ReadiumOCNavigator.h */,
+			);
+			name = Navigator;
+			sourceTree = "<group>";
+		};
+		160607F1A83983F32A8D96F83DC1431C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				3420AEADCBDD18FEC609145EBB9028ED /* RDContributor.h */,
+				EB87FAFAD8F408A7E2E474A10B3EF7A4 /* RDContributor.m */,
+				839B275F8C4808C1A2D411CF1DB34802 /* RDError.h */,
+				D375A9DEB1A402DD5943612DDB2EA4D7 /* RDError.m */,
+				4CE4795573E526E0F61716F965C36F0B /* RDFetcher.h */,
+				A98A4168522587EE6BBE6C37A27FE1B5 /* RDFetcher.m */,
+				E6BAA1E7464FC8A65E9E8690C57A15E2 /* RDHREF.h */,
+				F625AB11E8BD2AB91F472F41BB1D13D5 /* RDHREF.m */,
+				BF6E7F6FD0CDBBCE8BCF206FF27813AE /* RDJSON.h */,
+				68DA5860AD84A78A7445159C01FB11DD /* RDJSON.m */,
+				CC6C91BA351E7DA8E12D7FDED72455EF /* RDLink.h */,
+				AD0FA6700EDCC87E1E6A46043952D24C /* RDLink.m */,
+				1CD70DE722DB2DC6ECD52A289B9E35DB /* RDLocalizedString.h */,
+				2C8604B3DB1296C34FEA9825B2630CED /* RDLocalizedString.m */,
+				E4022C2E6C114EA8782D21E836B696B4 /* RDLocator.h */,
+				17332070EF605915ED6C8817E3651746 /* RDLocator.m */,
+				1E452DB4DE6BFEEFB9FA3F9641B3135B /* RDManifest.h */,
+				9CA9FAC78883AD4897031C505C2DBDE2 /* RDManifest.m */,
+				5582A092926FEAD0C0835D675971AD9F /* RDMediaType.h */,
+				5B4C1BA1B3D5208B04F9FD85628B4835 /* RDMediaType.m */,
+				5EF3BCC5BF8ADA798DEB5CC35EA9529E /* RDMetadata.h */,
+				288AE4BE53D0D4C926BB1B206F75E358 /* RDMetadata.m */,
+				06F08968EC02B938BB6880C615060096 /* RDPublication.h */,
+				2705337C42C9914456D79557E6AAE04A /* RDPublication.m */,
+				0A50CD4B6AB777F216ABA1D352CACAAD /* RDPublicationServices.h */,
+				36F8755EA98EEFEE932864984B99C5E5 /* RDPublicationServices.m */,
+				A83231897A698052B94B16BA5FBF2306 /* RDResource.h */,
+				99DDDF85F6D80DE37A35F34068211F68 /* RDResource.m */,
+				A43919737764A6AB658FB5C6C5D42AAC /* RDZIPArchive.h */,
+				7E5788DCC05C8815369412871AE71E92 /* RDZIPArchive.m */,
+				3F888B508B4BACDAC08B9524A22B111C /* ReadiumOCShared.h */,
+			);
+			name = Shared;
+			sourceTree = "<group>";
+		};
+		1C281F28BF59012E0E0B4DC8CA6AABBF /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EE0AC7A1C4F33BB78044F8EF90A09B3F /* Pods-ReadiumOCExample */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		2FE717FA525528DF1F74F76B6B958CED /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9589340A8BD5A744F7E3FCC1F1E5D40B /* EpubSources */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		4C35F48AB47711F719EAE12AE7C71CEB /* Streamer */ = {
+			isa = PBXGroup;
+			children = (
+				A50A6CAA7A6286D2F21DD9782BAEC001 /* RDDOCXParser.h */,
+				217209A1DE74AF951FB42C5673D54268 /* RDDOCXParser.m */,
+				0624393B39FC56BEFDB82E8C914321FF /* RDEPUBDeobfuscator.h */,
+				4ED6909B3470D1EBD7691C41F39D8FE7 /* RDEPUBDeobfuscator.m */,
+				D2704FBC3CFC0E0787D59E61AAC62619 /* RDEPUBNavigationParser.h */,
+				A72704074CF96EA43B26D496C4022243 /* RDEPUBNavigationParser.m */,
+				74D263DFA60DAA8F609912CA5A212D97 /* RDEPUBParser.h */,
+				B9736BF57FA7B2CE2D18270C7D83F057 /* RDEPUBParser.m */,
+				FE872E6A2A45E5E14CC440304E62160B /* RDEPUBPositionsService.h */,
+				BF0F1DEEDBA1B08F1D85DFC8217822B7 /* RDEPUBPositionsService.m */,
+				43A5D4132ED8A98766D384C173883FAC /* RDHTMLArticleParser.h */,
+				8F4BC38A0677A01E09EA16FBF27A0588 /* RDHTMLArticleParser.m */,
+				9289980948A7B6047884B8B8755E16FA /* RDImageParser.h */,
+				C8973333BC99A198E3A67EDC5DDCBE4A /* RDImageParser.m */,
+				5419D3400830E43B29A22E19E0235554 /* RDPDFParser.h */,
+				F5585D0007B05ACFEF53B28CB801B511 /* RDPDFParser.m */,
+				2E2EB3B0A80E57C4083FAB5FCC9AC3AC /* RDPublicationOpener.h */,
+				834079BA611A27AAE65F8F3F29017E92 /* RDPublicationOpener.m */,
+				ED3701FC04BC0B68EFD2D11EA2B41DCA /* RDPublicationParser.h */,
+				FB9B330343767EE008F8E2040AAF752E /* RDPublicationParser.m */,
+				A1B1EC1BF7A87247B143C375DC149BB3 /* RDTextParser.h */,
+				60300CAF16BB6FEF3787E6CEE2036D72 /* RDTextParser.m */,
+				821266DF8C4437FE8F47214C75C181EE /* RDXMLDocument.h */,
+				1334DFF340BC46440C4F8B569FA569F3 /* RDXMLDocument.m */,
+				0B4A42FE546A6E181EFF85706EE639F5 /* ReadiumOCStreamer.h */,
+			);
+			name = Streamer;
+			sourceTree = "<group>";
+		};
+		52548562744D3BE65E86E365EB746DB4 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6134E6DA6AAEB09119157F603005A897 /* EpubSources-dummy.m */,
+				A40C5B973182732AD0DE6C3351CF4FFE /* EpubSources-prefix.pch */,
+				04D3F7F278036E8FA03775452E6832AC /* EpubSources.debug.xcconfig */,
+				3579C93F9A989798865AE9949655742A /* EpubSources.release.xcconfig */,
+				03A52B575239AA585075D49204E972CC /* ResourceBundle-EpubSourcesNavigator-EpubSources-Info.plist */,
+			);
+			name = "Support Files";
+			path = "Pods/Target Support Files/EpubSources";
+			sourceTree = "<group>";
+		};
+		9589340A8BD5A744F7E3FCC1F1E5D40B /* EpubSources */ = {
+			isa = PBXGroup;
+			children = (
+				00614EFEA80DD9A2C4397FB34076F174 /* Navigator */,
+				FA4F7C3EE108D721D40908D41DC18CC5 /* Pod */,
+				160607F1A83983F32A8D96F83DC1431C /* Shared */,
+				4C35F48AB47711F719EAE12AE7C71CEB /* Streamer */,
+				52548562744D3BE65E86E365EB746DB4 /* Support Files */,
+			);
+			name = EpubSources;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		C00F9A6099FCAFA36E967B42E709FAB3 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0095BD75A7603E981BB2D9F7F95F7C89 /* EpubSources */,
+				3F73B867EAEFFEC8A1FA7D2C8DFFEF28 /* EpubSources-EpubSourcesNavigator */,
+				DE585BBF3B2FD45CFDC5C94ECA139561 /* Pods-ReadiumOCExample */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				2FE717FA525528DF1F74F76B6B958CED /* Development Pods */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				C00F9A6099FCAFA36E967B42E709FAB3 /* Products */,
+				1C281F28BF59012E0E0B4DC8CA6AABBF /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EE0AC7A1C4F33BB78044F8EF90A09B3F /* Pods-ReadiumOCExample */ = {
+			isa = PBXGroup;
+			children = (
+				E57E1C27C2A0F76D7CB564AAE34BB5EC /* Pods-ReadiumOCExample-acknowledgements.markdown */,
+				63F66C70D0AE062E5CD7A3FDB0F53AFD /* Pods-ReadiumOCExample-acknowledgements.plist */,
+				E435C43229A10CBD4C9A8D428AD55226 /* Pods-ReadiumOCExample-dummy.m */,
+				ACEDD0F60DE88770695F62DCF304A239 /* Pods-ReadiumOCExample-resources.sh */,
+				7D0F3CFB982D4B803697D25FD91DEBDA /* Pods-ReadiumOCExample.debug.xcconfig */,
+				D7D684C71E10A03A67082C5F963D4EA4 /* Pods-ReadiumOCExample.release.xcconfig */,
+			);
+			name = "Pods-ReadiumOCExample";
+			path = "Target Support Files/Pods-ReadiumOCExample";
+			sourceTree = "<group>";
+		};
+		FA4F7C3EE108D721D40908D41DC18CC5 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				93921C602D22BA007BDDC91EC8B64447 /* EpubSources.podspec */,
+				D92FA14D6884D34ADA3E99CDD390004F /* LICENSE */,
+				6055ADAAE32C3629D9B074EE37FF8B7D /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		0AB9185EBBACAEDE59F0195D5C0454A4 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		83D19ED4DDCDF5A83C6FC43424FB4587 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				66B5B0C7CEF011789017FFF6753C9E17 /* RDContributor.h in Headers */,
+				8FFBB41ABD638046EAAB755E81EF463F /* RDDecoration.h in Headers */,
+				C6DE69A9E34F640C4B399CB009BA9A75 /* RDDOCXParser.h in Headers */,
+				8E107BADE3E0D3FA9C525002BDEE3A19 /* RDEPUBDeobfuscator.h in Headers */,
+				4F96BD1A8335D0083EEEDDA7AD40CB6B /* RDEPUBNavigationParser.h in Headers */,
+				B44DE1DF8A8717007ABEBEA55F7F032A /* RDEPUBNavigatorViewController.h in Headers */,
+				69C2E386EC0621B496C1AB974355EFF4 /* RDEPUBParser.h in Headers */,
+				6581101C6BC85C9A0D9A718ABB96B074 /* RDEPUBPositionsService.h in Headers */,
+				9A13504D58328145D8651F88CA0103EE /* RDEPUBPreferences.h in Headers */,
+				C396C8EEA9B56185C5CD611E8FEDA858 /* RDError.h in Headers */,
+				CD0F3E67550C3F39C151A347186C1735 /* RDFetcher.h in Headers */,
+				D7BB31516239B2D97D7A7EC45A3FA621 /* RDHREF.h in Headers */,
+				80F3042B2B4FDCB80C9F3BB95E347B8C /* RDHTMLArticleParser.h in Headers */,
+				99A343C81E72E406F258885B2DA4E1C5 /* RDImageNavigatorViewController.h in Headers */,
+				5C98A176F616181753D0751CE1138AEB /* RDImageParser.h in Headers */,
+				1C38ABF221C4F993D6D6ECF364CB32C5 /* RDJSON.h in Headers */,
+				91F75FD80E0F223D951C5E131B340317 /* RDLink.h in Headers */,
+				49359F6962B509C6CDCC209007E8754C /* RDLocalizedString.h in Headers */,
+				1A229E3873968CB6805FB02FBEBE46BC /* RDLocator.h in Headers */,
+				2ED44E3967DD7109269CE32C666F5949 /* RDManifest.h in Headers */,
+				C4F296F6921857C77456606FC3193513 /* RDMediaType.h in Headers */,
+				FFA170FFAD96201E132B8E52194EAA15 /* RDMetadata.h in Headers */,
+				1FC4AE83CF4B0DE15CD30C68F05FAA28 /* RDNavigator.h in Headers */,
+				CC91ACAAC60F967149850FBA7CE99955 /* RDNavigatorResources.h in Headers */,
+				87D08BC68BEBA984D379566B498DB468 /* RDPDFNavigatorViewController.h in Headers */,
+				AE5ABA4C9F61E425E064DD23A16105B6 /* RDPDFParser.h in Headers */,
+				30DEA2758D6B49727A92848D47601EE3 /* RDPublication.h in Headers */,
+				DA08EEC6E3A01ECB732AD6D8FCA2815F /* RDPublicationOpener.h in Headers */,
+				D122DB46E348F80613DCCEADEAE8BADA /* RDPublicationParser.h in Headers */,
+				AB09A70314508439FBBFCBEBB78C52D9 /* RDPublicationResourceHandler.h in Headers */,
+				8CA71B563F2FDD2798BBC8E80F991AB5 /* RDPublicationServices.h in Headers */,
+				2266BEC0ED0F74A7475626EE0421981D /* RDResource.h in Headers */,
+				F11C69005658C9E6C1E59AA4F1052B78 /* RDTextParser.h in Headers */,
+				64BEC1005E34995FAED773B44CD425BB /* RDXMLDocument.h in Headers */,
+				71668B7D88D0A05186296AC2A29971DD /* RDZIPArchive.h in Headers */,
+				2C4B20AC1BEFF5F7B45710A56B2970C9 /* ReadiumOCNavigator.h in Headers */,
+				32F9EE859644E996C328B692217AB957 /* ReadiumOCShared.h in Headers */,
+				A6AA648D8A40568501B0027B438D5B60 /* ReadiumOCStreamer.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		4B827E423FB660F811EEB075D908F03C /* Pods-ReadiumOCExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 63FDC93091961B0F262F289D4E8E497E /* Build configuration list for PBXNativeTarget "Pods-ReadiumOCExample" */;
+			buildPhases = (
+				0AB9185EBBACAEDE59F0195D5C0454A4 /* Headers */,
+				681F41E3515E28006E91094D95ADE9AB /* Sources */,
+				2309F6627E8938250882B2EAC04119B8 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B175DE16DADAC6BED63C5E00CAA30FE9 /* PBXTargetDependency */,
+			);
+			name = "Pods-ReadiumOCExample";
+			productName = "Pods-ReadiumOCExample";
+			productReference = DE585BBF3B2FD45CFDC5C94ECA139561 /* Pods-ReadiumOCExample */;
+			productType = "com.apple.product-type.library.static";
+		};
+		6922EA1647E7762815657F6198909978 /* EpubSources */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 57E6E330993811FBC436AF0E89BE9801 /* Build configuration list for PBXNativeTarget "EpubSources" */;
+			buildPhases = (
+				83D19ED4DDCDF5A83C6FC43424FB4587 /* Headers */,
+				514B73696CDAD8F1F54512344D55307C /* Sources */,
+				B3BF57DDF4FF1EC5338CDBF8D0EBB120 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CA789A22E2AF04E9862DCBF88DE18DAC /* PBXTargetDependency */,
+			);
+			name = EpubSources;
+			productName = EpubSources;
+			productReference = 0095BD75A7603E981BB2D9F7F95F7C89 /* EpubSources */;
+			productType = "com.apple.product-type.library.static";
+		};
+		AA29C625A0B1AAA8314B73D5098210AF /* EpubSources-EpubSourcesNavigator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DA1E8DD1E0C41A7A93AF8E247DA35135 /* Build configuration list for PBXNativeTarget "EpubSources-EpubSourcesNavigator" */;
+			buildPhases = (
+				6CAF4D83B5B898594B4C1C8C8621B3FE /* Sources */,
+				98FC40458CBCD2803911B0CFD6793419 /* Frameworks */,
+				8F5B842807261F9A93714D3C281BD15D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "EpubSources-EpubSourcesNavigator";
+			productName = EpubSourcesNavigator;
+			productReference = 3F73B867EAEFFEC8A1FA7D2C8DFFEF28 /* EpubSources-EpubSourcesNavigator */;
+			productType = "com.apple.product-type.bundle";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C00F9A6099FCAFA36E967B42E709FAB3 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6922EA1647E7762815657F6198909978 /* EpubSources */,
+				AA29C625A0B1AAA8314B73D5098210AF /* EpubSources-EpubSourcesNavigator */,
+				4B827E423FB660F811EEB075D908F03C /* Pods-ReadiumOCExample */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8F5B842807261F9A93714D3C281BD15D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D4DF716F0D7EFB787160B212C52A8E97 /* readium-navigator.css in Resources */,
+				5BE047F75161194DBB56F50CD87BE522 /* readium-navigator.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		514B73696CDAD8F1F54512344D55307C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69802762321F01984E32A6070E9689CF /* EpubSources-dummy.m in Sources */,
+				7A7D51F836A384B76550EA57EF285E5E /* RDContributor.m in Sources */,
+				FCC898E5CDFA7B6056EDC1318B8E0D5B /* RDDecoration.m in Sources */,
+				D1F651A738E083A247B98123EAF9CC26 /* RDDOCXParser.m in Sources */,
+				0865FA1DDEED61374E6F7D7D10B53492 /* RDEPUBDeobfuscator.m in Sources */,
+				FB68347254354A9B2DC5EE8158040F62 /* RDEPUBNavigationParser.m in Sources */,
+				2CC7876464410521585B31CF0BADCB66 /* RDEPUBNavigatorViewController.m in Sources */,
+				00ED85C9E5C353F96CE33F4DF082DB7E /* RDEPUBParser.m in Sources */,
+				B04996B1A509433CA29E27EF69B792EA /* RDEPUBPositionsService.m in Sources */,
+				C9931B04994B720A0896F2F675DBECD3 /* RDEPUBPreferences.m in Sources */,
+				58C2DE5C71BAB496FC604C2FBC163026 /* RDError.m in Sources */,
+				37BD3DA7A0FE250CE1A94A54E0374896 /* RDFetcher.m in Sources */,
+				F08CD4EA36DE2673CD23E41AEA9B4643 /* RDHREF.m in Sources */,
+				59D50879E96118C5801125DD7D98AF07 /* RDHTMLArticleParser.m in Sources */,
+				6B756A8205F40C9A9C49CE679F5D05E4 /* RDImageNavigatorViewController.m in Sources */,
+				59586ACC30238AC4C3D2F81452C29B72 /* RDImageParser.m in Sources */,
+				7A32FCFA569C9783F819FBDD958C7DB9 /* RDJSON.m in Sources */,
+				69E58489069894AD40CE906DC1BF54A4 /* RDLink.m in Sources */,
+				6D60C3448E516ECFDBCA1918A0E73B2C /* RDLocalizedString.m in Sources */,
+				60C40E03A8159530581C4673A409B8F0 /* RDLocator.m in Sources */,
+				A6EE6CAD5535F8E5FB5AD52125D2BD86 /* RDManifest.m in Sources */,
+				DFE556868ACD12FAA7FA142D18F5AA4C /* RDMediaType.m in Sources */,
+				7D98765D682EC1972AACEDFC3BC85944 /* RDMetadata.m in Sources */,
+				D84EF13735E2241F88FBC69625E6D48E /* RDNavigator.m in Sources */,
+				B90EE5B5C1BB4A10CCEDDBB6CC25F949 /* RDPDFNavigatorViewController.m in Sources */,
+				F75C17560903F5EA3817F0A26DA1B6D5 /* RDPDFParser.m in Sources */,
+				A467DD8FE7C0138CFDF44ACDB2FD02F8 /* RDPublication.m in Sources */,
+				78CBD361C3EBF03BBA8042EEE05BDBF7 /* RDPublicationOpener.m in Sources */,
+				BEAEBA5F2C7E1A0A4B4A7E85C10C2FC2 /* RDPublicationParser.m in Sources */,
+				979C232560541B15B63677D5BB03951F /* RDPublicationResourceHandler.m in Sources */,
+				50F4684808720EFA262AD9BBF9082E3E /* RDPublicationServices.m in Sources */,
+				B3594FCC42CACE6F5674FEC50E46C174 /* RDResource.m in Sources */,
+				E294BA22CE17B55D80B0B0ABDED69A7B /* RDTextParser.m in Sources */,
+				10352AF85903660A0C3A80049C023926 /* RDXMLDocument.m in Sources */,
+				05A50D801D467B198ACF663D7DC93049 /* RDZIPArchive.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		681F41E3515E28006E91094D95ADE9AB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7EF5632E1DF3307025C5EEB0641DFEA1 /* Pods-ReadiumOCExample-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CAF4D83B5B898594B4C1C8C8621B3FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B175DE16DADAC6BED63C5E00CAA30FE9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = EpubSources;
+			target = 6922EA1647E7762815657F6198909978 /* EpubSources */;
+			targetProxy = D8BAC81A04BA8ABCCB22C700394E8F9B /* PBXContainerItemProxy */;
+		};
+		CA789A22E2AF04E9862DCBF88DE18DAC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "EpubSources-EpubSourcesNavigator";
+			target = AA29C625A0B1AAA8314B73D5098210AF /* EpubSources-EpubSourcesNavigator */;
+			targetProxy = 0E9F12C9E3FA7DEC9212C20D4EF03779 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		185F2035483BBABCAA117B95CDF31385 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 7D0F3CFB982D4B803697D25FD91DEBDA /* Pods-ReadiumOCExample.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		4BC7450F9457737EE3E637BA155B56F7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		5E4811FD1FEC7BEACC981D4BECD382EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D7D684C71E10A03A67082C5F963D4EA4 /* Pods-ReadiumOCExample.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		73483F34163D14D73F1FBA4C77239824 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 04D3F7F278036E8FA03775452E6832AC /* EpubSources.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/EpubSources/EpubSources-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = EpubSources;
+				PRODUCT_NAME = EpubSources;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		836773677A963C35A78E5B80751FDB3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3579C93F9A989798865AE9949655742A /* EpubSources.release.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/EpubSources";
+				IBSC_MODULE = EpubSources;
+				INFOPLIST_FILE = "Target Support Files/EpubSources/ResourceBundle-EpubSourcesNavigator-EpubSources-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = EpubSourcesNavigator;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Release;
+		};
+		8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		99567F32A242D7101947F0B1B4D58437 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3579C93F9A989798865AE9949655742A /* EpubSources.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/EpubSources/EpubSources-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = EpubSources;
+				PRODUCT_NAME = EpubSources;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D06EEDCC7FCFFB369307AF9CD9DF49B2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 04D3F7F278036E8FA03775452E6832AC /* EpubSources.debug.xcconfig */;
+			buildSettings = {
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/EpubSources";
+				IBSC_MODULE = EpubSources;
+				INFOPLIST_FILE = "Target Support Files/EpubSources/ResourceBundle-EpubSourcesNavigator-EpubSources-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				PRODUCT_NAME = EpubSourcesNavigator;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = bundle;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4BC7450F9457737EE3E637BA155B56F7 /* Debug */,
+				8B5A46FF8D3C1289CDEE3BAFACABCD2A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		57E6E330993811FBC436AF0E89BE9801 /* Build configuration list for PBXNativeTarget "EpubSources" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73483F34163D14D73F1FBA4C77239824 /* Debug */,
+				99567F32A242D7101947F0B1B4D58437 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		63FDC93091961B0F262F289D4E8E497E /* Build configuration list for PBXNativeTarget "Pods-ReadiumOCExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				185F2035483BBABCAA117B95CDF31385 /* Debug */,
+				5E4811FD1FEC7BEACC981D4BECD382EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DA1E8DD1E0C41A7A93AF8E247DA35135 /* Build configuration list for PBXNativeTarget "EpubSources-EpubSourcesNavigator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D06EEDCC7FCFFB369307AF9CD9DF49B2 /* Debug */,
+				836773677A963C35A78E5B80751FDB3C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

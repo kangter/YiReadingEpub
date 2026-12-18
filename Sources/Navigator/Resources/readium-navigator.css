@@ -1,0 +1,229 @@
+@namespace epub "http://www.idpf.org/2007/ops";
+
+/*
+ * ReadiumOC navigator styles, injected in every reflowable or fixed-layout resource.
+ * Inspired by Readium CSS: the user settings are exposed as CSS variables and enabled
+ * with classes on the root element by readium-navigator.js.
+ */
+
+:root {
+  --rd-margin: 20px;
+  --rd-margin-v: 24px;
+  --rd-font-size: 100%;
+  --rd-line-height: normal;
+  --rd-font-family: inherit;
+  --rd-text-align: start;
+  --rd-bg: #ffffff;
+  --rd-fg: #121212;
+  -webkit-text-size-adjust: 100% !important;
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Reflowable: font size */
+:root.rd-reflowable {
+  font-size: var(--rd-font-size) !important;
+}
+
+/* Paginated mode: one CSS column per screen, scrolled horizontally by JS. */
+:root.rd-paginated {
+  height: 100vh !important;
+  max-height: 100vh !important;
+  min-height: 100vh !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  min-width: 100% !important;
+  margin: 0 !important;
+  padding: var(--rd-margin-v) 0 !important;
+  box-sizing: border-box !important;
+  /* WebKit disables multi-column layout when only `column-count: 1` is set,
+     an explicit column width is required to get overflow columns. */
+  -webkit-column-width: 100vw !important;
+  column-width: 100vw !important;
+  -webkit-column-count: 1 !important;
+  column-count: 1 !important;
+  -webkit-column-gap: 0 !important;
+  column-gap: 0 !important;
+  -webkit-column-fill: auto !important;
+  column-fill: auto !important;
+}
+
+:root.rd-paginated body {
+  margin: 0 !important;
+  padding: 0 var(--rd-margin) !important;
+  box-sizing: border-box !important;
+  width: auto !important;
+  max-width: none !important;
+  overflow: visible !important;
+}
+
+:root.rd-paginated img,
+:root.rd-paginated svg,
+:root.rd-paginated video {
+  max-width: 100% !important;
+  max-height: calc(100vh - 2 * var(--rd-margin-v)) !important;
+  object-fit: contain;
+  box-sizing: border-box;
+  -webkit-column-break-inside: avoid;
+  break-inside: avoid;
+}
+
+/* Scrolled mode */
+:root.rd-scroll {
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+:root.rd-scroll body {
+  margin: 0 !important;
+  padding: var(--rd-margin-v) var(--rd-margin) !important;
+  box-sizing: border-box !important;
+  max-width: none !important;
+}
+
+:root.rd-scroll img,
+:root.rd-scroll svg,
+:root.rd-scroll video {
+  max-width: 100% !important;
+  height: auto;
+  box-sizing: border-box;
+}
+
+/* Fixed layout: the body is scaled by JS to fit the viewport. */
+:root.rd-fixed {
+  overflow: hidden !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+:root.rd-fixed body {
+  margin: 0 !important;
+  overflow: hidden !important;
+  transform-origin: 0 0;
+}
+
+/* Themes */
+:root.rd-theme-sepia,
+:root.rd-theme-dark {
+  background-color: var(--rd-bg) !important;
+  color: var(--rd-fg) !important;
+}
+
+:root.rd-theme-sepia body,
+:root.rd-theme-dark body {
+  background-color: transparent !important;
+  color: var(--rd-fg) !important;
+}
+
+:root.rd-theme-sepia body *:not(a):not(img):not(svg):not(video):not(.rd-decoration),
+:root.rd-theme-dark body *:not(a):not(img):not(svg):not(video):not(.rd-decoration) {
+  color: inherit !important;
+  background-color: transparent !important;
+  border-color: currentColor !important;
+}
+
+:root.rd-theme-sepia a {
+  color: #8b5a2b !important;
+}
+
+:root.rd-theme-dark a {
+  color: #8ab4f8 !important;
+}
+
+:root.rd-theme-dark img {
+  filter: brightness(0.85);
+}
+
+/* User settings */
+:root.rd-font-family body,
+:root.rd-font-family body *:not(code):not(pre):not(kbd):not(samp) {
+  font-family: var(--rd-font-family) !important;
+}
+
+:root.rd-line-height body,
+:root.rd-line-height body p,
+:root.rd-line-height body li,
+:root.rd-line-height body div,
+:root.rd-line-height body blockquote,
+:root.rd-line-height body dd {
+  line-height: var(--rd-line-height) !important;
+}
+
+:root.rd-text-align body p,
+:root.rd-text-align body li,
+:root.rd-text-align body blockquote,
+:root.rd-text-align body dd {
+  text-align: var(--rd-text-align) !important;
+}
+
+/* Footnotes are displayed in a popup by the navigator. */
+:root.rd-reflowable aside[epub|type~="footnote"],
+:root.rd-reflowable aside[epub|type~="rearnote"] {
+  display: none !important;
+}
+
+/* Decorations */
+.rd-decoration {
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.rd-decoration-highlight {
+  background-color: var(--rd-decoration-color) !important;
+}
+
+.rd-decoration-underline {
+  text-decoration: underline !important;
+  text-decoration-color: var(--rd-decoration-color) !important;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* Paragraph badges: a speech bubble with the number of decorations of the paragraph.
+   The count is generated content, it is neither selectable nor part of the text. */
+.rd-badge {
+  position: relative;
+  display: inline-block;
+  /* Enlarges the touch area without changing the line height. */
+  padding: 0.3em 0.2em;
+  margin: -0.3em 0 -0.3em 0.05em;
+  vertical-align: 0.35em;
+  line-height: 1;
+  text-indent: 0;
+  cursor: pointer;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.rd-badge::after {
+  content: attr(data-rd-count);
+  display: inline-block;
+  min-width: 1.6em;
+  box-sizing: border-box;
+  padding: 0.18em 0.45em;
+  border-radius: 0.8em;
+  background-color: var(--rd-decoration-color) !important;
+  color: #ffffff !important;
+  font: 600 0.68em/1.1 -apple-system, "PingFang SC", sans-serif !important;
+  font-style: normal !important;
+  letter-spacing: 0;
+  text-align: center;
+  text-decoration: none !important;
+  text-indent: 0;
+}
+
+/* The tail of the bubble, pointing to the paragraph. */
+.rd-badge::before {
+  content: "";
+  position: absolute;
+  left: 0.15em;
+  bottom: 0.3em;
+  border-style: solid;
+  border-width: 0.35em 0.35em 0 0;
+  border-color: var(--rd-decoration-color) transparent transparent transparent !important;
+  background-color: transparent !important;
+}
