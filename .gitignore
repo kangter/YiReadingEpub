@@ -1,0 +1,122 @@
+# Xcode
+## Build generated
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+## Other
+*.moved-aside
+*.xccheckout
+*.xcscmblueprint
+
+## Obj-C/Swift specific
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods
+Pods/
+# CocoaPods 核心忽略项
+Pods/                # 屏蔽Pods安装后生成的所有依赖库（核心）
+!Pods/Manifest.lock  # 【可选】如需锁定Pods版本，取消注释（不建议，优先用Podfile.lock）
+*.xcworkspace        # 屏蔽CocoaPods生成的workspace（若项目用workspace开发则保留，仅屏蔽Pods相关的自动修改）
+!YCMagazineiPadAPP.xcworkspace/contents.xcworkspacedata  # 保留项目原生workspace配置（按需）
+xcuserdata/          # 屏蔽Xcode用户自定义配置（含Pods相关的本地路径）
+xcshareddata/        # 屏蔽Xcode共享配置（如scheme中Pods相关的本地配置）
+# 精准匹配该文件（兜底，防止规则遗漏）
+YCMagazineForiPad/YCMagazineiPadAPP.xcworkspace/xcuserdata/
+xcuserdata/*/UserInterfaceState.xcuserstate
+
+# Pods 衍生文件
+*.symlinks/          # Pods符号链接目录
+Pods.xcodeproj/      # Pods生成的工程文件
+*.podspec.json       # 本地生成的podspec编译文件（非源码的podspec）
+.local_pods/         # 本地私有Pods缓存（若有）
+
+# 保留必要文件（不要忽略！）
+!Podfile             # 保留Podfile（依赖声明）
+!Podfile.lock        # 保留Podfile.lock（锁定依赖版本，团队协作必留）
+!*.podspec           # 保留自定义podspec文件（若项目是私有Pod库）
+
+
+# Carthage
+Carthage/
+!Cartfile
+!Cartfile.resolved
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# User settings
+*.xcuserstate
+*.xcuserdatad/
+*.xcscheme
+*.xcsettings
+xcuserdata/
+*.xcworkspace/xcuserdata/*.xcuserdatad/UserInterfaceState.xcuserstate
+
+# Misc
+.DS_Store
+*.swp
+*~
+*.lock
+
+# App specific
+*.app
+*.app.dSYM
+*.app.zip
+
+# Profiling data
+*.gcda
+*.gcno
+
+# Local development overrides
+.env.local
+*.env
+
+# Backup files
+*.bak
+
+# Logs
+*.log
+npm-debug.log*
+
+# Documentation
+doc/
+docs/
+*/docs/
+
+# Archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Dependency directories
+node_modules/
+bower_components/
+vendor/
+
+# Playgrounds
+*.playground
+
+# Swift Package Manager
+.swiftpm
+.build/
+
+# AppCode
+.idea/
+
+# .qoder/ 已跟踪 skills 共享技能文件,不整体忽略;仅忽略 IDE 自动生成的仓库知识库
+.qoder/repowiki/
+
