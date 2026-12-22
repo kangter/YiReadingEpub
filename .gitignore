@@ -66,6 +66,9 @@ fastlane/test_output
 xcuserdata/
 *.xcworkspace/xcuserdata/*.xcuserdatad/UserInterfaceState.xcuserstate
 
+# 精确匹配
+UserInterfaceState.xcuserstate
+
 # Misc
 .DS_Store
 *.swp
